@@ -1,0 +1,5 @@
+{
+  "name": "PayPadi Payment Gateway",
+  "description": "A user interface for PayPadi, a seamless payment gateway for platforms in Nigeria. It allows users to complete payments via card, USSD, or bank transfer.",
+  "requestFramePermissions": []
+}
